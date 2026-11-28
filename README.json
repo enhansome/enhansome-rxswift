@@ -505,7 +505,7 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-07-14T22:07:40Z",
-                "open_issues": 177,
+                "open_issues": 178,
                 "owner": "Moya",
                 "repo": "Moya",
                 "stars": 15353,
@@ -2261,7 +2261,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:12:38.278Z",
+    "last_updated": "2026-11-28T17:50:37.413Z",
     "original_repository_info": {
       "archived": false,
       "description": "An \"awesome\" type curated list of RxSwift library and learning material",
